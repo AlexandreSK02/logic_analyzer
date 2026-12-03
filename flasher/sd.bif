@@ -1,0 +1,8 @@
+// Загрузочный образ SD-карты: FSBL + U-Boot.
+// Битстрим сюда не входит — U-Boot'у PL не нужен.
+// Пути подставляются Makefile'ом.
+the_ROM_image:
+{
+    [bootloader] @FSBL@
+    @UBOOT@
+}

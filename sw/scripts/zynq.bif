@@ -1,0 +1,12 @@
+// BOOT.BIN для Zynq-7000.
+// bootgen запускается из этого каталога, пути - относительные.
+// Файлы сюда складывает Makefile (цель boot).
+//
+// >>> ЗАПОЛНИТЬ: если имя приложения в build_vitis.tcl отличается от "app",
+//     поправь имя elf ниже.
+the_ROM_image:
+{
+    [bootloader] fsbl.elf
+    system_top.bit
+    app.elf
+}
