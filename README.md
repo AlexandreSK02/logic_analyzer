@@ -111,8 +111,8 @@ XILINX_ROOT=/opt/Xilinx source ./setenv.sh
 4. Генерирует BIF и вызывает `bootgen` → `build/BOOT.BIN`.
 
 ## Чтобы развернуть исходники для Vitis:
-1. Выбираем нужную директорию ../ofdm_git/sw/workspace 
-2. File --> Import -- > Eclipse workspace or zip file --> Select root directory (/ofdm_git/sw/workspace)
+1. Выбираем нужную директорию ../sw/workspace 
+2. File --> Import -- > Eclipse workspace or zip file --> Select root directory (/sw/workspace)
 3. Finish
 
 ## Внесение изменений
